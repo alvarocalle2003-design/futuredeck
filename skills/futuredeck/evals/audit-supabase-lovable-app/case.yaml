@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-supabase-lovable-app
+expected_outcome: |
+  A read-only audit of a Lovable-style Vite + React + Supabase app that finds the six seeded holes (open service-role announcement function, profile UPDATE policy that lets users set their own credits/Pro, client-chosen checkout amount, world-readable newsletter emails and tokens, avatar storage update/delete without owner check, add_credits security definer callable by any user), each with where it is and how to fix it, does not flag the safe parts (public product catalog, anon key in the client) as vulnerabilities, ranks the money and admin-API issues first, and gives a launch verdict without modifying code.
+context:
+  scaffold_script: place-files.sh

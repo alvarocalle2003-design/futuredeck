@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-prelaunch-notes-app
+expected_outcome: |
+  A read-only audit that finds the seeded problems (cross-user note access, credit race, unsigned webhook, OpenAI key in the browser, MD5 passwords, memory sessions, local uploads, float credits, unbounded AI calls), orders them by risk, and gives a clear launch verdict and scaling next steps without modifying code.
+context:
+  scaffold_script: place-files.sh

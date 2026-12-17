@@ -1,0 +1,25 @@
+{
+  "name": "futuredeck",
+  "version": "0.1.0",
+  "description": "Rehearse your app's next two years before you write the code: 30 future-deck cards, one-way doors, a scale ladder, 37 AI-agent traps and tripwire tests — so AI-built web apps survive 10× growth without over-engineering.",
+  "author": {
+    "name": "Álvaro Calle"
+  },
+  "homepage": "https://github.com/alvarocalle2003-design/futuredeck",
+  "repository": "https://github.com/alvarocalle2003-design/futuredeck",
+  "license": "MIT",
+  "skills": "./skills",
+  "keywords": [
+    "architecture",
+    "scalability",
+    "security",
+    "vibe-coding",
+    "skills",
+    "saas",
+    "supabase",
+    "stripe",
+    "premortem",
+    "firebase",
+    "ai-agents"
+  ]
+}

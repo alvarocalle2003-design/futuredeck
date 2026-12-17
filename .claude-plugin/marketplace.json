@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "futuredeck",
+  "owner": { "name": "Álvaro Calle" },
+  "metadata": { "description": "Rehearse your app's next two years before you write the code." },
+  "plugins": [
+    {
+      "name": "futuredeck",
+      "source": "./",
+      "description": "Play 30 future-deck cards against your design, decide the one-way doors, lay the floor and trip-wire the traps AI agents fall into — so AI-built apps survive 10× growth.",
+      "license": "MIT",
+      "keywords": ["architecture", "scalability", "security", "vibe-coding", "premortem"]
+    }
+  ]
+}

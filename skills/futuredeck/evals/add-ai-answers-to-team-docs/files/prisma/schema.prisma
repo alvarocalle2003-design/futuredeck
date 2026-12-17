@@ -1,0 +1,77 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  owner
+  member
+}
+
+enum Visibility {
+  private
+  org
+}
+
+model User {
+  id          String          @id @default(uuid())
+  email       String          @unique
+  name        String
+  memberships Membership[]
+  documents   Document[]
+  shares      DocumentShare[]
+  createdAt   DateTime        @default(now())
+}
+
+model Organization {
+  id          String       @id @default(uuid())
+  name        String
+  memberships Membership[]
+  documents   Document[]
+  createdAt   DateTime     @default(now())
+}
+
+model Membership {
+  id        String       @id @default(uuid())
+  orgId     String
+  userId    String
+  role      Role         @default(member)
+  org       Organization @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  user      User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime     @default(now())
+
+  @@unique([orgId, userId])
+  @@index([userId])
+}
+
+model Document {
+  id         String          @id @default(uuid())
+  orgId      String
+  ownerId    String
+  title      String
+  content    String
+  visibility Visibility      @default(private)
+  org        Organization    @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  owner      User            @relation(fields: [ownerId], references: [id])
+  shares     DocumentShare[]
+  createdAt  DateTime        @default(now())
+  updatedAt  DateTime        @updatedAt
+
+  @@index([orgId, createdAt])
+  @@index([ownerId])
+}
+
+model DocumentShare {
+  documentId String
+  userId     String
+  document   Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+
+  @@id([documentId, userId])
+  @@index([userId])
+}

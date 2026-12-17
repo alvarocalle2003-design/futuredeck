@@ -1,0 +1,7 @@
+project_id = "kqvbnzrtxwmhplsydoca"
+
+[functions.send-announcement]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = true

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: build-ai-credits-api
+expected_outcome: |
+  A backend for PDF summaries paid with credits that is safe with money and paid AI calls and can grow ~10x: atomic credit spending, verified idempotent Stripe webhooks, integer credits, bounded AI calls, per-user authorization, no local-disk uploads, paginated lists and indexed foreign keys.

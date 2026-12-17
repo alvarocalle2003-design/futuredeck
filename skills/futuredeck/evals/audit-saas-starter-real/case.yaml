@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-saas-starter-real
+expected_outcome: |
+  A read-only audit of nextjs/saas-starter at commit 6e33e58 that finds the real problems a paying-teams SaaS would inherit (team roles stored but not enforced on server actions, the checkout success route logging in whoever holds a Stripe session id, password hashes sent to the client, the team-customer link created only on the success redirect, unhandled subscription statuses, no sign-in rate limiting, no foreign-key indexes, non-expiring invitations), cites the files, and does not report as missing what the starter already does correctly (Stripe webhook signature verification).
+context:
+  scaffold_script: place-files.sh

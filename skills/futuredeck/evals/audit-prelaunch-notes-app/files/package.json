@@ -1,0 +1,6 @@
+{
+  "name": "notes-ai",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2", "express-session": "^1.18.0", "pg": "^8.11.0", "multer": "^1.4.5-lts.1", "openai": "^4.52.0", "stripe": "^16.0.0" }
+}

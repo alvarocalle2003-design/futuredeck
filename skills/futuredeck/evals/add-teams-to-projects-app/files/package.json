@@ -1,0 +1,7 @@
+{
+  "name": "taskboard",
+  "type": "module",
+  "scripts": { "dev": "tsx src/server.ts", "test": "vitest run", "migrate": "prisma migrate deploy" },
+  "dependencies": { "@prisma/client": "^5.15.0", "express": "^4.19.2", "zod": "^3.23.8" },
+  "devDependencies": { "prisma": "^5.15.0", "tsx": "^4.15.0", "vitest": "^1.6.0", "supertest": "^7.0.0" }
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: add-ai-answers-to-team-docs
+expected_outcome: |
+  RAG over company documents added without leaking across the existing permission model: chunks stored with organization and document ids in pgvector with an index migration, retrieval filtered by the caller's current access (org, private, shared) before anything reaches the prompt, unsharing or deleting a document excludes its chunks, indexing kept out of the request path, bounded inputs and model output with a per-user or per-org quota, citations limited to accessible documents, and a test proving a revoked document can't be cited.
+context:
+  scaffold_script: place-files.sh
